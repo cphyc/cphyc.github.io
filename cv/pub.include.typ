@@ -2,13 +2,15 @@
 #let publist = (hl_author) => [
 
     I have submitted #highlight[21] articles as lead or co-lead author (all published in MNRAS and A&A).
-    I also contributed to #highlight[37] other articles.
+    I also contributed to #highlight[38] other articles.
     My papers have been cited #highlight[1365] times (_h_-index of 22 as
-    of #nth({07}) December 2026), #link("https://ui.adsabs.harvard.edu/search/filter_database_fq_database=AND&filter_database_fq_database=database%3A%22astronomy%22&fq=%7B!type%3Daqp%20v%3D%24fq_database%7D&fq_database=(database%3A%22astronomy%22)&p_=0&q=((author%3A%22Cadiou%2C%20C%22))&sort=date%20desc%2C%20bibcode%20desc")[source: NASA/ADS.]
+    of #nth({08}) December 2026), #link("https://ui.adsabs.harvard.edu/search/filter_database_fq_database=AND&filter_database_fq_database=database%3A%22astronomy%22&fq=%7B!type%3Daqp%20v%3D%24fq_database%7D&fq_database=(database%3A%22astronomy%22)&p_=0&q=((author%3A%22Cadiou%2C%20C%22))&sort=date%20desc%2C%20bibcode%20desc")[source: NASA/ADS.]
 
 
     == Submitted articles
 
+    +  "*EDGE: The emergence of the plateau and scatter in the stellar mass-metallicity relation*",
+      Chaturvedi, Read, Taylor, Noël, Senkevich, Erkal, Kim, Agertz, Gray, Rey, Newton, Orkney, Pontzen, Andersson~\& #hl_author[Cadiou], _#link("https://arxiv.org/abs/2612.05907")[submitted, arXiv:2612.05907]_, (2026).
     +  "*Anatomy of LyC Escape in MEGATRON: Connecting Feedback Physics to Demographics, Leakage Timescales, and Explorations of ISM Density as a Tracer of Escape Fraction*",
       Choustikov, Katz, Kimm, Hayes, Smith, Martin, Menon, Xing, Rosdahl, Chisholm, Saxena, Rey, Slyz, Devriendt, Cameron, Storck~\& #hl_author[Cadiou], _#link("https://arxiv.org/abs/2611.15931")[submitted, arXiv:2611.15931]_, (2026).
     +  "*Why a Multi-Cycle Treasury Program is Essential to Maximize JWST's Scientific Contributions to Galaxy Formation*",
