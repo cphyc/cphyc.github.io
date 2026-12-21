@@ -2,9 +2,9 @@
 #let publist = (hl_author) => [
 
     I have submitted #highlight[21] articles as lead or co-lead author (all published in MNRAS and A&A).
-    I also contributed to #highlight[39] other articles.
-    My papers have been cited #highlight[1369] times (_h_-index of 22 as
-    of #nth({20}) December 2026), #link("https://ui.adsabs.harvard.edu/search/filter_database_fq_database=AND&filter_database_fq_database=database%3A%22astronomy%22&fq=%7B!type%3Daqp%20v%3D%24fq_database%7D&fq_database=(database%3A%22astronomy%22)&p_=0&q=((author%3A%22Cadiou%2C%20C%22))&sort=date%20desc%2C%20bibcode%20desc")[source: NASA/ADS.]
+    I also contributed to #highlight[40] other articles.
+    My papers have been cited #highlight[1371] times (_h_-index of 22 as
+    of #nth({21}) December 2026), #link("https://ui.adsabs.harvard.edu/search/filter_database_fq_database=AND&filter_database_fq_database=database%3A%22astronomy%22&fq=%7B!type%3Daqp%20v%3D%24fq_database%7D&fq_database=(database%3A%22astronomy%22)&p_=0&q=((author%3A%22Cadiou%2C%20C%22))&sort=date%20desc%2C%20bibcode%20desc")[source: NASA/ADS.]
 
 
     == Submitted articles
@@ -26,6 +26,8 @@
 
     == Published articles
 
+    +  "*EDGE: the emergence of the plateau and scatter in the stellar mass-metallicity relation*",
+      Chaturvedi, Read, Taylor, Noël, Senkevich, Erkal, Kim, Agertz, Gray, Rey, Newton, Orkney, Pontzen, Andersson~\& #hl_author[Cadiou], _Monthly Notices of the Royal Astronomical Society, 554, stag2182_, (2027).
     +  "*Revisiting the Missing Baryon Problem: Baryon Redistribution across Halo Evolution*",
       Seo, Jeon, Contini, Dubois, #hl_author[Cadiou], Han, Jang, Peirani, Pichon, Rhee~\& Yi, _#link("https://arxiv.org/abs/2611.03814")[The Astrophysical Journal, 1012, 250]_, (2026).
     +  "*Early onset of the hot circumgalactic medium around Milky Way galaxies*",
