@@ -3,16 +3,14 @@
 
     I have submitted #highlight[21] articles as lead or co-lead author (all published in MNRAS and A&A).
     I also contributed to #highlight[40] other articles.
-    My papers have been cited #highlight[1371] times (_h_-index of 22 as
-    of #nth({22}) December 2026), #link("https://ui.adsabs.harvard.edu/search/filter_database_fq_database=AND&filter_database_fq_database=database%3A%22astronomy%22&fq=%7B!type%3Daqp%20v%3D%24fq_database%7D&fq_database=(database%3A%22astronomy%22)&p_=0&q=((author%3A%22Cadiou%2C%20C%22))&sort=date%20desc%2C%20bibcode%20desc")[source: NASA/ADS.]
+    My papers have been cited #highlight[1372] times (_h_-index of 22 as
+    of #nth({23}) December 2026), #link("https://ui.adsabs.harvard.edu/search/filter_database_fq_database=AND&filter_database_fq_database=database%3A%22astronomy%22&fq=%7B!type%3Daqp%20v%3D%24fq_database%7D&fq_database=(database%3A%22astronomy%22)&p_=0&q=((author%3A%22Cadiou%2C%20C%22))&sort=date%20desc%2C%20bibcode%20desc")[source: NASA/ADS.]
 
 
     == Submitted articles
 
     +  "*Decrypting The Physics of Strong-Line Metallicity Calibrations with MEGATRON: The Importance of ISM Conditions Driven by Cycles of Bursty Star Formation*",
       Choustikov, Laseter, Katz, Witstok, Cameron, Isobe, Rey, Quilt, Fakiolas, Matsumoto, Slyz, Devriendt~\& #hl_author[Cadiou], _#link("https://arxiv.org/abs/2612.11966")[submitted, arXiv:2612.11966]_, (2026).
-    +  "*EDGE: The emergence of the plateau and scatter in the stellar mass-metallicity relation*",
-      Chaturvedi, Read, Taylor, Noël, Senkevich, Erkal, Kim, Agertz, Gray, Rey, Newton, Orkney, Pontzen, Andersson~\& #hl_author[Cadiou], _#link("https://arxiv.org/abs/2612.05907")[submitted, arXiv:2612.05907]_, (2026).
     +  "*Anatomy of LyC Escape in MEGATRON: Connecting Feedback Physics to Demographics, Leakage Timescales, and Explorations of ISM Density as a Tracer of Escape Fraction*",
       Choustikov, Katz, Kimm, Hayes, Smith, Martin, Menon, Xing, Rosdahl, Chisholm, Saxena, Rey, Slyz, Devriendt, Cameron, Storck~\& #hl_author[Cadiou], _#link("https://arxiv.org/abs/2611.15931")[submitted, arXiv:2611.15931]_, (2026).
     +  "*Why a Multi-Cycle Treasury Program is Essential to Maximize JWST's Scientific Contributions to Galaxy Formation*",
@@ -64,6 +62,8 @@
       Andersson, Rey, Pontzen, #hl_author[Cadiou], Agertz, Read~\& Martin, _#link("https://arxiv.org/abs/2409.08073")[The Astrophysical Journal, 978, 129]_, (2025).
     +  "*How complex are galaxies? A non-parametric estimation of the intrinsic dimensionality of wide-band photometric data*",
       #hl_author[Cadiou], Laigle~\& Agertz, _#link("https://arxiv.org/abs/2404.02962")[Monthly Notices of the Royal Astronomical Society, 537, 1869]_, (2025).
+    +  "*yt-project/yt\_astro\_analysis: yt\_astro\_analysis 1.1.4 Release*",
+      Smith, Turk, ZuHone, Robert, Skory, Hummels, Myers, Kowalik, #hl_author[Cadiou], eganhila, Skillman, Warren, Wise, gsiisg, madcpf, Leitner, Scopatz, de Val-Borro, Stark, Ho, Keller, Dong, Richardson, Krafczyk, Goldbaum, Sankar~\& stonnes, _-999_, (2025).
     +  "*Running with the bulls: The frequency of star-disc encounters in the Taurus star-forming region*",
       Winter, Benisty, Shuai, Dûchene, Cuello, Anania, #hl_author[Cadiou]~\& Joncour, _#link("https://arxiv.org/abs/2409.13021")[Astronomy and Astrophysics, 691, A43]_, (2024).
     +  "*The AGORA High-resolution Galaxy Simulations Comparison Project. IV. Halo and Galaxy Mass Assembly in a Cosmological Zoom-in Simulation at z ≤ 2*",
